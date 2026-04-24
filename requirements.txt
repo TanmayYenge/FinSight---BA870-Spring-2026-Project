@@ -1,0 +1,14 @@
+# FinSight — Python Dependencies
+# Install with:  pip install -r requirements.txt
+
+streamlit>=1.35.0        # Web app framework
+pandas>=2.0.0            # Data manipulation
+numpy>=1.24.0            # Numerical computing
+scikit-learn>=1.3.0      # ML models (Random Forest, KMeans, PCA, StandardScaler)
+yfinance>=0.2.40         # Live stock & financial data from Yahoo Finance
+plotly>=5.18.0           # Interactive charts
+openpyxl>=3.1.0          # Excel (.xlsx) file reading/writing
+xlrd>=2.0.1              # Excel (.xls legacy format) reading
+scipy>=1.11.0            # Statistical functions
+joblib>=1.3.0            # Model saving/loading (rf_pipeline.pkl)
+requests>=2.31.0         # HTTP requests

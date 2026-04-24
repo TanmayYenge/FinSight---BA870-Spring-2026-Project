@@ -1,0 +1,15 @@
+{
+  "features": [
+    "current_ratio",
+    "quick_ratio",
+    "gross_margin",
+    "net_margin",
+    "roa",
+    "roe",
+    "debt_to_equity",
+    "debt_to_assets",
+    "asset_turnover",
+    "interest_coverage"
+  ],
+  "version": "1.0"
+}

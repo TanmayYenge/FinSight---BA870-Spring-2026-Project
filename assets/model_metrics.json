@@ -1,0 +1,39 @@
+{
+  "source": "WRDS Compustat Annual Fundamentals",
+  "label": "Next-year net income < 0 (forward-looking distress proxy)",
+  "time_split": {
+    "train": "fyear \u2264 2017",
+    "val": "2018\u20132019",
+    "test": "fyear \u2265 2020"
+  },
+  "training_rows": 32540,
+  "distress_rate": 0.4077414234695718,
+  "features": [
+    "current_ratio",
+    "quick_ratio",
+    "gross_margin",
+    "net_margin",
+    "roa",
+    "roe",
+    "debt_to_equity",
+    "debt_to_assets",
+    "asset_turnover",
+    "interest_coverage"
+  ],
+  "debt_definition": "dltt + dlc (long-term + current portion)",
+  "equity_definition": "ceq preferred; seq as fallback",
+  "validation_auc": 0.882,
+  "test_auc": 0.9012,
+  "feature_importance": {
+    "current_ratio": 0.7,
+    "quick_ratio": 0.8,
+    "gross_margin": 2.2,
+    "net_margin": 22.4,
+    "roa": 24.4,
+    "roe": 8.9,
+    "debt_to_equity": 2.5,
+    "debt_to_assets": 1.4,
+    "asset_turnover": 1.0,
+    "interest_coverage": 35.6
+  }
+}
